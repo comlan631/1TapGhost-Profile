@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1TapGhost - Gamer Profile</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Press Start 2P', cursive; }
+    body { background-color:#0a0a0a; color:#f0f0f0; overflow-x:hidden; }
+    a { color:#ff1a1a; text-decoration:none; transition:0.3s; }
+    a:hover { color:#ff4c4c; }
+
+    header { text-align:center; padding:50px 20px; background:#111; border-bottom:2px solid #ff1a1a; position:relative; }
+    header img { width:160px; border-radius:10%; border:3px solid #ff1a1a; animation: float 3s ease-in-out infinite; }
+    header h1 { margin:20px 0 10px; font-size:28px; color:#ff1a1a; text-shadow: 0 0 15px #ff1a1a; }
+    header p { font-size:14px; color:#aaa; }
+
+    @keyframes float {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    section { padding:50px 20px; max-width:1000px; margin:0 auto; }
+    h2 { font-size:24px; color:#ff1a1a; margin-bottom:20px; text-align:center; text-shadow: 0 0 10px #ff1a1a; }
+
+    .stats { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+    .stat { background:#111; padding:20px; border-radius:10px; width:220px; text-align:center; border:1px solid #ff1a1a; transition: transform 0.3s, box-shadow 0.3s; }
+    .stat:hover { transform: scale(1.05); box-shadow: 0 0 20px #ff1a1a; }
+    .stat h3 { margin-bottom:10px; color:#fff; text-shadow: 0 0 5px #ff1a1a; }
+    .stat p { color:#aaa; }
+
+    .socials { text-align:center; margin-top:20px; }
+    .socials a { margin:0 15px; font-size:20px; }
+
+    footer { text-align:center; padding:20px; color:#555; background:#111; border-top:2px solid #ff1a1a; }
+
+    @media(max-width:600px){ .stats { flex-direction:column; align-items:center; } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Replace this placeholder with your Edge-style 2D character image -->
+    <img src="https://via.placeholder.com/160x160.png?text=Edge+Character" alt="1TapGhost Edge Character">
+    <h1>1TapGhost</h1>
+    <p>Pro Gamer | Streamer | Leaderboard Crusher</p>
+    <div class="socials">
+      <a href="https://www.twitch.tv/" target="_blank">Twitch</a>
+      <a href="https://www.youtube.com/@1TapGhost" target="_blank">YouTube</a>
+      <a href="https://discord.com/" target="_blank">Discord</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p style="text-align:center;">I’m 1TapGhost, a hardcore gamer dominating FPS and battle royale games. Streaming daily and climbing the leaderboards with style!</p>
+  </section>
+
+  <section>
+    <h2>Game Stats</h2>
+    <div class="stats">
+      <div class="stat">
+        <h3>COD Mobile</h3>
+        <p>K/D: 2.7</p>
+        <p>Wins: 180</p>
+      </div>
+      <div class="stat">
+        <h3>Blood Strike</h3>
+        <p>K/D: 3.2</p>
+        <p>Wins: 220</p>
+      </div>
+      <div class="stat">
+        <h3>Fortnite</h3>
+        <p>K/D: 1.9</p>
+        <p>Wins: 130</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Streams / Videos</h2>
+    <div style="text-align:center;">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed?listType=user_uploads&list=1TapGhost" 
+        title="1TapGhost YouTube Channel" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 1TapGhost. All rights reserved.
+  </footer>
+
+</body>
+</html>
